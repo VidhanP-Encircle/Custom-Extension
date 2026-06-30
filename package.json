@@ -1,0 +1,29 @@
+{
+  "name": "vidhan-extension",
+  "version": "1.0.0",
+  "description": "Chrome Extension Lifecycle Reference Project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "package": "node scripts/package.mjs",
+    "lint": "eslint 'src/**/*.ts'",
+    "format": "prettier --write 'src/**/*.{ts,html,css}'",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/chrome": "^0.0.260",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "archiver": "^7.0.1",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "sharp": "^0.35.2",
+    "terser": "^5.48.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.1.4"
+  }
+}
